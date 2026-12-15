@@ -1,0 +1,6 @@
+timestamp,config_id,fold,slide_auc,slide_log_loss,patient_auc,patient_log_loss,patient_acc,n_seeds,emb_dim,num_gnn_layers,gmt_k,gmt_heads,gmt_encoder_blocks,patient_agg,include_nontumor,lr,early_stop_metric,notes
+2026-12-04T13:27:28.030129,abmil_balanced_vi_conch,0,0.6917562724014337,0.7322151314350671,0.64,0.7177882583762771,0.5666666666666667,5,256,3,128,4,2,max,False,0.0002,patient_logloss,"ABMIL balanced VI (downsampled), CONCH v1.5"
+2026-12-04T13:42:52.533026,abmil_balanced_vi_conch,1,0.7274749721913236,0.6442032775428662,0.7422222222222222,0.6188814605563935,0.7,5,256,3,128,4,2,max,False,0.0002,patient_logloss,"ABMIL balanced VI (downsampled), CONCH v1.5"
+2026-12-04T13:52:55.391247,abmil_balanced_vi_conch,2,0.7494929006085193,0.6349380679666808,0.72,0.6402670427983597,0.6666666666666666,5,256,3,128,4,2,max,False,0.0002,patient_logloss,"ABMIL balanced VI (downsampled), CONCH v1.5"
+2026-12-04T14:05:33.376398,abmil_balanced_vi_conch,3,0.7153846153846154,0.6652130202220427,0.7857142857142857,0.585290064251572,0.7931034482758621,5,256,3,128,4,2,max,False,0.0002,patient_logloss,"ABMIL balanced VI (downsampled), CONCH v1.5"
+2026-12-04T14:21:04.959779,abmil_balanced_vi_conch,4,0.6611764705882353,0.6493049064894831,0.7,0.6309557256701106,0.6206896551724138,5,256,3,128,4,2,max,False,0.0002,patient_logloss,"ABMIL balanced VI (downsampled), CONCH v1.5"

@@ -1,0 +1,1553 @@
+{
+  "train": [
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/9738.h5",
+      "label": 0,
+      "pid": "100280"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/9737.h5",
+      "label": 0,
+      "pid": "100280"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11361.h5",
+      "label": 0,
+      "pid": "100381"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10618.h5",
+      "label": 1,
+      "pid": "100681"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11788.h5",
+      "label": 1,
+      "pid": "100881"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11787.h5",
+      "label": 1,
+      "pid": "100881"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11786.h5",
+      "label": 1,
+      "pid": "100881"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9665.h5",
+      "label": 0,
+      "pid": "101066"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10136.h5",
+      "label": 0,
+      "pid": "101192"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9993.h5",
+      "label": 1,
+      "pid": "101397"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000151.h5",
+      "label": 1,
+      "pid": "101834"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000152.h5",
+      "label": 1,
+      "pid": "101834"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9684.h5",
+      "label": 0,
+      "pid": "102455"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9683.h5",
+      "label": 0,
+      "pid": "102455"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9682.h5",
+      "label": 0,
+      "pid": "102455"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9681.h5",
+      "label": 0,
+      "pid": "102455"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/9988.h5",
+      "label": 0,
+      "pid": "103232"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10046.h5",
+      "label": 0,
+      "pid": "103232"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000293.h5",
+      "label": 1,
+      "pid": "103359"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000294.h5",
+      "label": 1,
+      "pid": "103359"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11042.h5",
+      "label": 1,
+      "pid": "104363"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11043.h5",
+      "label": 1,
+      "pid": "104363"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000111.h5",
+      "label": 1,
+      "pid": "104386"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/9757.h5",
+      "label": 1,
+      "pid": "105051"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/9756.h5",
+      "label": 1,
+      "pid": "105051"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10619.h5",
+      "label": 0,
+      "pid": "105165"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10530.h5",
+      "label": 0,
+      "pid": "105165"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10184.h5",
+      "label": 0,
+      "pid": "105165"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000045.h5",
+      "label": 0,
+      "pid": "105677"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000046.h5",
+      "label": 0,
+      "pid": "105677"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000032.h5",
+      "label": 1,
+      "pid": "105719"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000033.h5",
+      "label": 1,
+      "pid": "105719"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000037.h5",
+      "label": 1,
+      "pid": "105719"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11259.h5",
+      "label": 1,
+      "pid": "106063"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11260.h5",
+      "label": 1,
+      "pid": "106063"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11262.h5",
+      "label": 1,
+      "pid": "106063"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10460.h5",
+      "label": 1,
+      "pid": "106070"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10461.h5",
+      "label": 1,
+      "pid": "106070"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11007.h5",
+      "label": 0,
+      "pid": "106194"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11008.h5",
+      "label": 0,
+      "pid": "106194"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11357.h5",
+      "label": 1,
+      "pid": "106229"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11358.h5",
+      "label": 1,
+      "pid": "106229"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11359.h5",
+      "label": 1,
+      "pid": "106229"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11471.h5",
+      "label": 0,
+      "pid": "106246"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9463.h5",
+      "label": 0,
+      "pid": "106971"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9462.h5",
+      "label": 0,
+      "pid": "106971"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11003.h5",
+      "label": 1,
+      "pid": "107012"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11004.h5",
+      "label": 1,
+      "pid": "107012"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11005.h5",
+      "label": 1,
+      "pid": "107012"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9976.h5",
+      "label": 1,
+      "pid": "107077"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9975.h5",
+      "label": 1,
+      "pid": "107077"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9974.h5",
+      "label": 1,
+      "pid": "107077"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch7_7x/20x_256px_0px_overlap/features_conch_v15/9939.h5",
+      "label": 0,
+      "pid": "107434"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch7_7x/20x_256px_0px_overlap/features_conch_v15/9949.h5",
+      "label": 0,
+      "pid": "107434"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch6_7x/20x_256px_0px_overlap/features_conch_v15/9500.h5",
+      "label": 0,
+      "pid": "108034"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch6_7x/20x_256px_0px_overlap/features_conch_v15/9499.h5",
+      "label": 0,
+      "pid": "108034"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11252.h5",
+      "label": 0,
+      "pid": "108061"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9475.h5",
+      "label": 1,
+      "pid": "108453"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9474.h5",
+      "label": 1,
+      "pid": "108453"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11432.h5",
+      "label": 1,
+      "pid": "108625"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11433.h5",
+      "label": 1,
+      "pid": "108625"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11435.h5",
+      "label": 1,
+      "pid": "108625"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11436.h5",
+      "label": 1,
+      "pid": "108625"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9497.h5",
+      "label": 1,
+      "pid": "108797"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9496.h5",
+      "label": 1,
+      "pid": "108797"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10904.h5",
+      "label": 1,
+      "pid": "108906"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10905.h5",
+      "label": 1,
+      "pid": "108906"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10939.h5",
+      "label": 1,
+      "pid": "108906"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10021.h5",
+      "label": 0,
+      "pid": "109025"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch6_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000107.h5",
+      "label": 0,
+      "pid": "109198"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch6_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000108.h5",
+      "label": 0,
+      "pid": "109198"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch6_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000110.h5",
+      "label": 0,
+      "pid": "109198"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000104.h5",
+      "label": 1,
+      "pid": "109345"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000105.h5",
+      "label": 1,
+      "pid": "109345"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11247.h5",
+      "label": 1,
+      "pid": "109807"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11248.h5",
+      "label": 1,
+      "pid": "109807"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11249.h5",
+      "label": 1,
+      "pid": "109807"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10503.h5",
+      "label": 1,
+      "pid": "110054"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10443.h5",
+      "label": 1,
+      "pid": "110054"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10504.h5",
+      "label": 1,
+      "pid": "110054"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11429.h5",
+      "label": 0,
+      "pid": "110196"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11430.h5",
+      "label": 0,
+      "pid": "110196"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10508.h5",
+      "label": 0,
+      "pid": "110253"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10509.h5",
+      "label": 0,
+      "pid": "110253"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10510.h5",
+      "label": 0,
+      "pid": "110253"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11454.h5",
+      "label": 1,
+      "pid": "110356"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11455.h5",
+      "label": 1,
+      "pid": "110356"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11456.h5",
+      "label": 1,
+      "pid": "110356"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/9469.h5",
+      "label": 0,
+      "pid": "111835"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/9468.h5",
+      "label": 0,
+      "pid": "111835"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000223.h5",
+      "label": 1,
+      "pid": "112041"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000224.h5",
+      "label": 1,
+      "pid": "112041"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000025.h5",
+      "label": 0,
+      "pid": "112052"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000026.h5",
+      "label": 0,
+      "pid": "112052"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000174.h5",
+      "label": 0,
+      "pid": "112073"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10886.h5",
+      "label": 1,
+      "pid": "112261"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10669.h5",
+      "label": 1,
+      "pid": "112261"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000269.h5",
+      "label": 0,
+      "pid": "112414"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000270.h5",
+      "label": 0,
+      "pid": "112414"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10877.h5",
+      "label": 0,
+      "pid": "112575"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10878.h5",
+      "label": 0,
+      "pid": "112575"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000068.h5",
+      "label": 1,
+      "pid": "112802"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000069.h5",
+      "label": 1,
+      "pid": "112802"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000070.h5",
+      "label": 1,
+      "pid": "112802"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11295.h5",
+      "label": 1,
+      "pid": "113176"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11296.h5",
+      "label": 1,
+      "pid": "113176"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11462.h5",
+      "label": 0,
+      "pid": "113814"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11463.h5",
+      "label": 0,
+      "pid": "113814"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11107.h5",
+      "label": 1,
+      "pid": "113894"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11036.h5",
+      "label": 1,
+      "pid": "113894"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11038.h5",
+      "label": 1,
+      "pid": "113894"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10381.h5",
+      "label": 1,
+      "pid": "113918"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10382.h5",
+      "label": 1,
+      "pid": "113918"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10384.h5",
+      "label": 1,
+      "pid": "113918"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10411.h5",
+      "label": 1,
+      "pid": "114057"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10412.h5",
+      "label": 1,
+      "pid": "114057"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000216.h5",
+      "label": 0,
+      "pid": "114616"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11105.h5",
+      "label": 1,
+      "pid": "114936"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11106.h5",
+      "label": 1,
+      "pid": "114936"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11104.h5",
+      "label": 0,
+      "pid": "115110"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000134.h5",
+      "label": 1,
+      "pid": "115571"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000135.h5",
+      "label": 1,
+      "pid": "115571"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000136.h5",
+      "label": 1,
+      "pid": "115571"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch7_7x/20x_256px_0px_overlap/features_conch_v15/9680.h5",
+      "label": 0,
+      "pid": "116137"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch7_7x/20x_256px_0px_overlap/features_conch_v15/9679.h5",
+      "label": 0,
+      "pid": "116137"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10015.h5",
+      "label": 1,
+      "pid": "116289"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10938.h5",
+      "label": 0,
+      "pid": "117289"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000154.h5",
+      "label": 1,
+      "pid": "117601"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000155.h5",
+      "label": 1,
+      "pid": "117601"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000156.h5",
+      "label": 1,
+      "pid": "117601"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11345.h5",
+      "label": 1,
+      "pid": "117612"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11346.h5",
+      "label": 1,
+      "pid": "117612"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000161.h5",
+      "label": 0,
+      "pid": "117618"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000162-002.h5",
+      "label": 0,
+      "pid": "117618"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000250.h5",
+      "label": 1,
+      "pid": "117994"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000251-001.h5",
+      "label": 1,
+      "pid": "117994"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11382.h5",
+      "label": 1,
+      "pid": "118464"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11383.h5",
+      "label": 1,
+      "pid": "118464"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch5_7x/20x_256px_0px_overlap/features_conch_v15/10520.h5",
+      "label": 0,
+      "pid": "118552"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11321.h5",
+      "label": 1,
+      "pid": "118602"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000086.h5",
+      "label": 0,
+      "pid": "118672"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10402.h5",
+      "label": 0,
+      "pid": "119839"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10403.h5",
+      "label": 0,
+      "pid": "119839"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/9390.h5",
+      "label": 0,
+      "pid": "119911"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10860.h5",
+      "label": 1,
+      "pid": "120410"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10876.h5",
+      "label": 1,
+      "pid": "120410"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10653.h5",
+      "label": 1,
+      "pid": "120410"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9747.h5",
+      "label": 0,
+      "pid": "120701"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9746.h5",
+      "label": 0,
+      "pid": "120701"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9745.h5",
+      "label": 0,
+      "pid": "120701"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000240.h5",
+      "label": 0,
+      "pid": "120730"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000241.h5",
+      "label": 0,
+      "pid": "120730"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/9808.h5",
+      "label": 1,
+      "pid": "120907"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/9953.h5",
+      "label": 1,
+      "pid": "120907"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch6_7x/20x_256px_0px_overlap/features_conch_v15/10852.h5",
+      "label": 0,
+      "pid": "120969"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000125.h5",
+      "label": 0,
+      "pid": "121004"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000126.h5",
+      "label": 0,
+      "pid": "121004"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000127.h5",
+      "label": 0,
+      "pid": "121004"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10111.h5",
+      "label": 1,
+      "pid": "121099"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10110.h5",
+      "label": 1,
+      "pid": "121099"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11001.h5",
+      "label": 0,
+      "pid": "122590"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11124.h5",
+      "label": 1,
+      "pid": "123067"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11125.h5",
+      "label": 1,
+      "pid": "123067"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10859.h5",
+      "label": 0,
+      "pid": "123072"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000120.h5",
+      "label": 0,
+      "pid": "123324"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000121.h5",
+      "label": 0,
+      "pid": "123324"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/9389.h5",
+      "label": 0,
+      "pid": "123629"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/9388.h5",
+      "label": 0,
+      "pid": "123629"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11351.h5",
+      "label": 0,
+      "pid": "124864"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11352.h5",
+      "label": 0,
+      "pid": "124864"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000253.h5",
+      "label": 0,
+      "pid": "125070"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000254.h5",
+      "label": 0,
+      "pid": "125070"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000289.h5",
+      "label": 1,
+      "pid": "125649"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000290.h5",
+      "label": 1,
+      "pid": "125649"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000291.h5",
+      "label": 1,
+      "pid": "125649"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000292.h5",
+      "label": 1,
+      "pid": "125649"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10162.h5",
+      "label": 1,
+      "pid": "126657"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10161.h5",
+      "label": 1,
+      "pid": "126657"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11233.h5",
+      "label": 1,
+      "pid": "126823"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11234.h5",
+      "label": 1,
+      "pid": "126823"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10887.h5",
+      "label": 1,
+      "pid": "127242"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10672.h5",
+      "label": 1,
+      "pid": "127242"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch5_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000062.h5",
+      "label": 0,
+      "pid": "127923"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch5_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000063.h5",
+      "label": 0,
+      "pid": "127923"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11236.h5",
+      "label": 0,
+      "pid": "128544"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11237.h5",
+      "label": 0,
+      "pid": "128544"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11238.h5",
+      "label": 0,
+      "pid": "128544"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11239.h5",
+      "label": 0,
+      "pid": "128544"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11240.h5",
+      "label": 0,
+      "pid": "128544"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000185.h5",
+      "label": 1,
+      "pid": "128669"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000186.h5",
+      "label": 1,
+      "pid": "128669"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11030.h5",
+      "label": 1,
+      "pid": "128899"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11031.h5",
+      "label": 1,
+      "pid": "128899"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11032.h5",
+      "label": 1,
+      "pid": "128899"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11033.h5",
+      "label": 1,
+      "pid": "128899"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11034.h5",
+      "label": 1,
+      "pid": "128899"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10674.h5",
+      "label": 0,
+      "pid": "131005"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10675.h5",
+      "label": 0,
+      "pid": "131005"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10122.h5",
+      "label": 1,
+      "pid": "131174"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10121.h5",
+      "label": 1,
+      "pid": "131174"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000142.h5",
+      "label": 0,
+      "pid": "131397"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000143.h5",
+      "label": 0,
+      "pid": "131397"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10492.h5",
+      "label": 1,
+      "pid": "131423"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10494.h5",
+      "label": 1,
+      "pid": "131423"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000277.h5",
+      "label": 0,
+      "pid": "132606"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11279.h5",
+      "label": 0,
+      "pid": "133231"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11280.h5",
+      "label": 0,
+      "pid": "133231"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11281.h5",
+      "label": 0,
+      "pid": "133231"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch7_7x/20x_256px_0px_overlap/features_conch_v15/10408.h5",
+      "label": 0,
+      "pid": "133934"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch7_7x/20x_256px_0px_overlap/features_conch_v15/10409.h5",
+      "label": 0,
+      "pid": "133934"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11229.h5",
+      "label": 1,
+      "pid": "134082"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10378.h5",
+      "label": 1,
+      "pid": "134491"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10379.h5",
+      "label": 1,
+      "pid": "134491"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10380.h5",
+      "label": 1,
+      "pid": "134491"
+    }
+  ],
+  "val": [
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000098.h5",
+      "label": 1,
+      "pid": "100954"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000100.h5",
+      "label": 1,
+      "pid": "100954"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000101.h5",
+      "label": 1,
+      "pid": "100954"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10131.h5",
+      "label": 0,
+      "pid": "102746"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10130.h5",
+      "label": 0,
+      "pid": "102746"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10372.h5",
+      "label": 0,
+      "pid": "102746"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10856.h5",
+      "label": 0,
+      "pid": "103189"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10857.h5",
+      "label": 0,
+      "pid": "103189"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9482.h5",
+      "label": 1,
+      "pid": "105562"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9481.h5",
+      "label": 1,
+      "pid": "105562"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11185.h5",
+      "label": 0,
+      "pid": "106364"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11186.h5",
+      "label": 0,
+      "pid": "106364"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000262.h5",
+      "label": 1,
+      "pid": "107561"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000263.h5",
+      "label": 1,
+      "pid": "107561"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000264.h5",
+      "label": 1,
+      "pid": "107561"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10484.h5",
+      "label": 1,
+      "pid": "109889"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10485.h5",
+      "label": 1,
+      "pid": "109889"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11263.h5",
+      "label": 0,
+      "pid": "110217"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11264.h5",
+      "label": 0,
+      "pid": "110217"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11265.h5",
+      "label": 0,
+      "pid": "110217"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11215.h5",
+      "label": 0,
+      "pid": "113041"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11217.h5",
+      "label": 0,
+      "pid": "113041"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11218.h5",
+      "label": 0,
+      "pid": "113041"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000159.h5",
+      "label": 0,
+      "pid": "117373"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9723.h5",
+      "label": 0,
+      "pid": "117966"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11010.h5",
+      "label": 0,
+      "pid": "121169"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11191.h5",
+      "label": 1,
+      "pid": "121893"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11192.h5",
+      "label": 1,
+      "pid": "121893"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000131.h5",
+      "label": 1,
+      "pid": "122226"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000132.h5",
+      "label": 1,
+      "pid": "122226"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10419.h5",
+      "label": 0,
+      "pid": "124323"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10420.h5",
+      "label": 0,
+      "pid": "124323"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10514.h5",
+      "label": 0,
+      "pid": "124323"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10134.h5",
+      "label": 1,
+      "pid": "132386"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10133.h5",
+      "label": 1,
+      "pid": "132386"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10636.h5",
+      "label": 1,
+      "pid": "134371"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10851.h5",
+      "label": 1,
+      "pid": "134371"
+    }
+  ],
+  "test": [
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11445.h5",
+      "label": 0,
+      "pid": "100012"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11446.h5",
+      "label": 0,
+      "pid": "100012"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11333.h5",
+      "label": 0,
+      "pid": "100824"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11334.h5",
+      "label": 0,
+      "pid": "100824"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10862.h5",
+      "label": 0,
+      "pid": "102267"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10499.h5",
+      "label": 1,
+      "pid": "102537"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10500.h5",
+      "label": 1,
+      "pid": "102537"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch7_7x/20x_256px_0px_overlap/features_conch_v15/10153.h5",
+      "label": 0,
+      "pid": "102676"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10994.h5",
+      "label": 1,
+      "pid": "103621"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/10995.h5",
+      "label": 1,
+      "pid": "103621"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/11427.h5",
+      "label": 0,
+      "pid": "103760"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11413.h5",
+      "label": 0,
+      "pid": "105602"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9550.h5",
+      "label": 1,
+      "pid": "106507"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9549.h5",
+      "label": 1,
+      "pid": "106507"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11348.h5",
+      "label": 1,
+      "pid": "107807"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11349.h5",
+      "label": 1,
+      "pid": "107807"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11350.h5",
+      "label": 1,
+      "pid": "107807"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch5_7x/20x_256px_0px_overlap/features_conch_v15/10639.h5",
+      "label": 1,
+      "pid": "108046"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch5_7x/20x_256px_0px_overlap/features_conch_v15/10640.h5",
+      "label": 1,
+      "pid": "108046"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10400.h5",
+      "label": 0,
+      "pid": "110061"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/10401.h5",
+      "label": 0,
+      "pid": "110061"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000029.h5",
+      "label": 1,
+      "pid": "110987"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000030.h5",
+      "label": 1,
+      "pid": "110987"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000023.h5",
+      "label": 1,
+      "pid": "111448"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000024.h5",
+      "label": 1,
+      "pid": "111448"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9778.h5",
+      "label": 0,
+      "pid": "113598"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9777.h5",
+      "label": 0,
+      "pid": "113598"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/9776.h5",
+      "label": 0,
+      "pid": "113598"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11368.h5",
+      "label": 0,
+      "pid": "114103"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10889.h5",
+      "label": 0,
+      "pid": "115345"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/10678.h5",
+      "label": 0,
+      "pid": "115345"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9741.h5",
+      "label": 0,
+      "pid": "116597"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/9740.h5",
+      "label": 0,
+      "pid": "116597"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10127.h5",
+      "label": 1,
+      "pid": "116602"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10126.h5",
+      "label": 1,
+      "pid": "116602"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000113.h5",
+      "label": 1,
+      "pid": "117627"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000116.h5",
+      "label": 1,
+      "pid": "117627"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11303.h5",
+      "label": 1,
+      "pid": "120707"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11304.h5",
+      "label": 1,
+      "pid": "120707"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11306.h5",
+      "label": 1,
+      "pid": "120707"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/9461.h5",
+      "label": 0,
+      "pid": "122117"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/9460.h5",
+      "label": 0,
+      "pid": "122117"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/9459.h5",
+      "label": 0,
+      "pid": "122117"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/11460.h5",
+      "label": 0,
+      "pid": "125727"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000090.h5",
+      "label": 1,
+      "pid": "126576"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000091.h5",
+      "label": 1,
+      "pid": "126576"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/10417.h5",
+      "label": 1,
+      "pid": "126792"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000077.h5",
+      "label": 1,
+      "pid": "126977"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch4_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000078.h5",
+      "label": 1,
+      "pid": "126977"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000259.h5",
+      "label": 1,
+      "pid": "128156"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch3_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000260.h5",
+      "label": 1,
+      "pid": "128156"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11285.h5",
+      "label": 0,
+      "pid": "129511"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch2_7x/20x_256px_0px_overlap/features_conch_v15/11286.h5",
+      "label": 0,
+      "pid": "129511"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11112.h5",
+      "label": 1,
+      "pid": "129627"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/11113.h5",
+      "label": 1,
+      "pid": "129627"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000181.h5",
+      "label": 0,
+      "pid": "133786"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000182.h5",
+      "label": 0,
+      "pid": "133786"
+    },
+    {
+      "slide_path": "/restricted/projectnb/luadfrp/trident_output/nlst_batch1_7x/20x_256px_0px_overlap/features_conch_v15/NLSI0000184.h5",
+      "label": 0,
+      "pid": "133786"
+    }
+  ]
+}
